@@ -1,0 +1,597 @@
+{
+  "project": {
+    "name": "姚运祺 Personal Website",
+    "version": "1.0",
+    "purpose": "个人网站设计指南 — 供 Figma AI 生成完整的个人网站设计",
+    "design_style": "Swiss International Style (瑞士国际主义风格)",
+    "last_updated": "2026-05-26"
+  },
+
+  "personal_info": {
+    "name_zh": "姚运祺",
+    "name_en": "Yao Yunqi",
+    "email": "yY2826126839@outlook.com",
+    "phone": "18679932351",
+    "hometown": "江西",
+    "current_location": "中国",
+    "personal_positioning": "数据驱动思维的商业分析师 · 即将入学 Johns Hopkins MSBA",
+    "keywords": [
+      "数据分析师",
+      "未来商业领袖",
+      "全球视野",
+      "终身学习者",
+      "Python 实践者",
+      "金融 + AI"
+    ],
+    "short_bio": "我叫姚运祺，2026 年即将入学 Johns Hopkins 攻读商业分析与人工智能硕士。我热衷于用数据驱动的方式理解商业世界，从几内亚铝土矿到中国期货市场，从信用债分析到高净值客户服务——每一次实习都在拓宽我的分析维度。"
+  },
+
+  "design_system": {
+    "style": "Swiss International Style",
+    "philosophy": "无衬线字体、网格系统、非对称布局、大量留白、直角纯色",
+    "color_palette": {
+      "primary_background": "#FAFAF8",
+      "primary_background_name": "高级灰白 (Paper)",
+      "primary_text": "#0A0A0A",
+      "primary_text_name": "近黑 (Ink)",
+      "accent_color": "#002FA7",
+      "accent_color_name": "克莱因蓝 IKB (International Klein Blue)",
+      "accent_on_dark": "#FFFFFF",
+      "secondary_text": "#525252",
+      "helper_text": "#737373",
+      "light_grey_bg": "#F0F0EE",
+      "mid_grey_divider": "#D4D4D2",
+      "border_subtle": "#E0E0E0",
+      "color_rules": [
+        "单一锚点色：整站只使用 IKB 蓝作为强调色，不允许出现第二种高亮色",
+        "禁止渐变，所有色块必须为纯色",
+        "禁止阴影和圆角",
+        "白色背景为主，黑色文字，IKB 蓝仅用于局部强调"
+      ]
+    },
+    "typography": {
+      "primary_sans": "Inter, Helvetica Neue, Helvetica, system-ui",
+      "chinese_fallback": "PingFang SC, Noto Sans SC, Microsoft YaHei UI",
+      "mono": "JetBrains Mono, IBM Plex Mono, SF Mono",
+      "weight_hierarchy": {
+        "mega_headlines_8vw_plus": "200 (ExtraLight)",
+        "section_titles_4_8vw": "200–300 (ExtraLight–Light)",
+        "mid_headers_1_8_4vw": "300–400 (Light–Regular)",
+        "body_text_16_20px": "400–500 (Regular–Medium)",
+        "meta_labels_13_15px": "500–600 (Medium–SemiBold)"
+      },
+      "size_rules": {
+        "body_minimum": "18px",
+        "card_description_minimum": "16px",
+        "meta_label_minimum": "14px",
+        "heading_body_contrast_ratio": "至少 8:1"
+      },
+      "chinese_headline_sizing": {
+        "1_line_8_chars_or_less": "min(6.4vw, 11.2vh)",
+        "2_lines_8_chars_each_or_less": "min(5.8vw, 10.2vh)",
+        "2_lines_up_to_12_chars": "min(5.2vw, 9.2vh)",
+        "3_lines_or_more": "优先改写标题；不得已用 min(4.6vw, 8.2vh)"
+      }
+    },
+    "grid_system": {
+      "columns": 12,
+      "gap": "2vh / 1.2vw",
+      "spacing_tokens": {
+        "sp_3": "8px",
+        "sp_4": "12px",
+        "sp_5": "16px",
+        "sp_6": "24px",
+        "sp_7": "32px",
+        "sp_8": "40px",
+        "sp_9": "48px",
+        "sp_10": "64px",
+        "sp_11": "80px",
+        "sp_12": "96px",
+        "sp_13": "160px"
+      },
+      "alignment": "左对齐为主，允许非对称布局，大量留白"
+    },
+    "decoration_rules": [
+      "1px hairline 极细分隔线",
+      "直角方块装饰（禁止圆点）",
+      "点阵 (dot matrix) 仅用于 Hero 区域",
+      "禁止任何 border-radius、box-shadow、linear-gradient",
+      "禁止 9px 圆形装饰点",
+      "所有图片容器直角、无阴影"
+    ]
+  },
+
+  "pages": [
+    {
+      "id": "page_01",
+      "title": "封面 · Cover",
+      "type": "hero_cover",
+      "background": "IKB 克莱因蓝满屏 (#002FA7) + ASCII 字符点阵呼吸场动画",
+      "layout": "全屏居中",
+      "content": {
+        "eyebrow": "BUSINESS ANALYTICS & AI · JOHNS HOPKINS MS",
+        "main_title": "姚运祺",
+        "subtitle_emphasis": "Personal Website",
+        "description": "为 Figma AI 准备的个人网站设计蓝图 · 数据驱动 · 瑞士国际主义风格 · 白 / 黑 / 克莱因蓝",
+        "meta": "姚运祺 · 2026 · yY2826126839@outlook.com",
+        "page_indicator": "01 / 08"
+      },
+      "animation": "ASCII 字符场持续呼吸 + 文字 fade-up 序列入场",
+      "figma_ai_notes": "封面可使用 IKB 全屏 + 几何粒子动画，中文名用 ExtraLight 200 字重，英文用 italic 强调"
+    },
+    {
+      "id": "page_02",
+      "title": "关于我 · About Me",
+      "type": "split_statement",
+      "layout": "左黑底 + 右白底 分屏",
+      "content": {
+        "left_half": {
+          "background": "黑色 (#0A0A0A)",
+          "section_label": "PERSONAL POSITIONING",
+          "statement": "数据驱动\n商业分析",
+          "statement_emphasis_word": "商业分析",
+          "description": "以数据分析为内核，以商业洞察为外延。跨越金融、期货、投资的多元实习背景，塑造全局视野。",
+          "footer": "Jiangxi · Dalian · Shanghai · DC"
+        },
+        "right_half": {
+          "background": "白色",
+          "section_label": "TAGS & FIGMA AI ZONE",
+          "tags": ["数据分析师", "未来商业领袖", "全球视野", "终身学习者", "Python 实践者", "金融 + AI"],
+          "bio_paragraph": "我叫姚运祺，2026 年即将入学 Johns Hopkins 攻读商业分析与人工智能硕士。我热衷于用数据驱动的方式理解商业世界，从几内亚铝土矿到中国期货市场，从信用债分析到高净值客户服务——每一次实习都在拓宽我的分析维度。",
+          "figma_ai_design_zone": {
+            "description": "此处可由 Figma AI 自由发挥个人品牌视觉",
+            "suggestions": [
+              "添加个人标志 / Logo",
+              "设计个性化背景图案",
+              "放置动态交互元素",
+              "自定义字体排版风格"
+            ],
+            "placeholder_style": "虚线边框 + 右上角 IKB 蓝色方块标记"
+          }
+        }
+      },
+      "figma_ai_notes": "左侧黑底区域可加入动态粒子效果；右侧标签可设计为可点击筛选的交互组件；虚线区域完全留给 AI 发挥"
+    },
+    {
+      "id": "page_03",
+      "title": "教育轨迹 · Education Timeline",
+      "type": "vertical_timeline_with_kpi",
+      "layout": "纵向时间轴 + 底部4列KPI数据",
+      "content": {
+        "section_title": "教育轨迹",
+        "section_label": "ACADEMIC TIMELINE",
+        "timeline_nodes": [
+          {
+            "year": "2026–27",
+            "institution_short": "JHU",
+            "degree_level": "MS",
+            "institution_full": "约翰霍普金斯大学 · Carey 商学院",
+            "program": "商业分析与人工智能 · 华盛顿 DC",
+            "highlight": true,
+            "details": "已录取 | 聚焦数据分析、机器学习与商业决策"
+          },
+          {
+            "year": "2022–26",
+            "institution_short": "DUFE",
+            "degree_level": "BS",
+            "institution_full": "东北财经大学 · 萨里国际学院",
+            "program": "财务会计学 · 大连",
+            "highlight": false,
+            "details": "GPA 3.84/5.00（专业前 25%）"
+          }
+        ],
+        "kpi_row": [
+          { "label": "GPA", "value": "3.84", "unit": "/5.00", "note": "专业前 25%", "accent": true },
+          { "label": "IELTS", "value": "7.0", "unit": "", "note": "学术类", "accent": false },
+          { "label": "GMAT FE", "value": "625", "unit": "", "note": "等同旧版 700+", "accent": false },
+          { "label": "主修方向", "value": "ML & Analytics", "unit": "", "note": "数据分析 · 机器学习 · 商业决策", "accent": false }
+        ],
+        "figma_ai_zone": "此处可由 Figma AI 设计为交互式教育时间轴模块，添加动画、图标与悬停效果"
+      },
+      "figma_ai_notes": "时间轴可添加滚动触发动画；KPI 数字可设计为 count-up 动画；建议加入学校 logo 图标"
+    },
+    {
+      "id": "page_04",
+      "title": "实习经历 · Internship Highlights",
+      "type": "four_cards_grid",
+      "layout": "顶部 IKB 蓝线 + 大标题 + 4列等宽卡片",
+      "content": {
+        "section_title": "实习经历",
+        "section_label": "FOUR INTERNSHIPS · 四段实习",
+        "top_accent_line": "IKB 蓝色短发丝顶线 (80px)",
+        "cards": [
+          {
+            "kpi": "$500M",
+            "company": "申投投资",
+            "role": "项目经理助理",
+            "location": "深圳",
+            "period": "2026.01–04",
+            "highlights": [
+              "主导几内亚铝土矿行业研究，独立完成 12+ 矿区全链条分析",
+              "Python 海关数据模型推算竞品产量，偏差 < 15%",
+              "跨国协作俄罗斯及巴尔干 5 国政策环境扫描"
+            ],
+            "tags": ["ALUMINA", "CROSS-BORDER", "PYTHON"],
+            "figma_ai_marker": true
+          },
+          {
+            "kpi": "85%+",
+            "company": "上海期货交易所",
+            "role": "商品二部 实习生",
+            "location": "上海",
+            "period": "2025.08–09",
+            "highlights": [
+              "ARIMA 时间序列预测准确率 85%+",
+              "深度参与能化期货高质量发展专项课题",
+              "撰写《20号胶期货业务细则》修订草案"
+            ],
+            "tags": ["ARIMA", "REGULATORY", "WIND"],
+            "figma_ai_marker": true
+          },
+          {
+            "kpi": "200+",
+            "company": "江西金控投资集团",
+            "role": "运营管理部 实习生",
+            "location": "南昌",
+            "period": "2024.07–08",
+            "highlights": [
+              "撰写信用债一二级市场分析简报，梳理 200+ 只信用债数据",
+              "系统梳理 6 大业务线投资布局与组织架构",
+              "识别信息流断点 3 处并提出优化建议"
+            ],
+            "tags": ["CREDIT BONDS", "OPTIMIZATION", "ANALYSIS"],
+            "figma_ai_marker": true
+          },
+          {
+            "kpi": "150+",
+            "company": "招商银行",
+            "role": "财富管理部 实习生",
+            "location": "上海",
+            "period": "2025.07–08",
+            "highlights": [
+              "整理 150+ 条高净值客户资产配置数据",
+              "识别 3 类潜在交叉销售机会",
+              "参与 30+ 位客户回访，客户满意度环比提升"
+            ],
+            "tags": ["HNWI", "CROSS-SELL", "CRM"],
+            "figma_ai_marker": true
+          }
+        ]
+      },
+      "figma_ai_notes": "每张卡片底部预留 Figma AI 设计标记区；卡片 KPI 数字可用 IKB 蓝强调；悬停时可展开完整描述"
+    },
+    {
+      "id": "page_05",
+      "title": "技能矩阵 · Skills Matrix",
+      "type": "horizontal_bar_chart",
+      "layout": "左右双栏 + 横向条形图 + 底部 Figma AI 交互区",
+      "content": {
+        "section_title": "技能矩阵",
+        "section_label": "SKILLS & COMPETENCIES",
+        "technical_skills": [
+          { "name": "Python (Pandas/NumPy)", "level": 90, "accent": true },
+          { "name": "SQL", "level": 85, "accent": true },
+          { "name": "时间序列分析 (ARIMA)", "level": 85, "accent": true },
+          { "name": "Excel 高级 (数据透视表/Power Query)", "level": 80, "accent": true },
+          { "name": "Wind / iFinD", "level": 75, "accent": false },
+          { "name": "回归分析", "level": 75, "accent": false }
+        ],
+        "soft_skills": [
+          { "name": "跨文化协作", "level": 90, "accent": false },
+          { "name": "数据可视化", "level": 85, "accent": false },
+          { "name": "项目管理", "level": 80, "accent": false },
+          { "name": "行业研究", "level": 85, "accent": false },
+          { "name": "英语沟通 (雅思7.0)", "level": 80, "accent": false },
+          { "name": "团队领导", "level": 75, "accent": false }
+        ],
+        "certifications": "全国计算机二级 · IMA 校园管理会计案例大赛 校级二等奖 · 校级三优一红表彰",
+        "figma_ai_zone": "此处可由 Figma AI 设计为交互式技能雷达图或动态条形图"
+      },
+      "figma_ai_notes": "技能条可设计为 IKB 蓝色填充动画；建议加入雷达图作为替代展示方式；可实现筛选切换（技术/软技能）"
+    },
+    {
+      "id": "page_06",
+      "title": "生活维度 · Hobbies & Passions",
+      "type": "photo_grid_3x2",
+      "layout": "3×2 图片网格 + 图片标注 + 底部 Figma AI 区域",
+      "content": {
+        "section_title": "生活维度",
+        "section_label": "BEYOND WORK · 爱好与探索",
+        "photos": [
+          {
+            "category": "摄影",
+            "tag": "NIKON Z fc",
+            "path": "/Users/yaoyunqi/Desktop/个人生活照/9f9cca61828cd34343e5ddb252fc47a0.JPG",
+            "description": "摄影作品 — 使用 Nikon Z fc 拍摄"
+          },
+          {
+            "category": "登山",
+            "tag": "OUTDOOR",
+            "path": "/Users/yaoyunqi/Desktop/个人生活照/IDG_20251116_130546_454.JPG",
+            "description": "户外登山探险"
+          },
+          {
+            "category": "阅读",
+            "tag": "READING",
+            "path": "/Users/yaoyunqi/Desktop/个人生活照/IMG_0018.JPG",
+            "description": "阅读与学习时光"
+          },
+          {
+            "category": "探索",
+            "tag": "EXPLORATION",
+            "path": "/Users/yaoyunqi/Desktop/个人生活照/IDG_20260125_180820_355.JPG",
+            "description": "探索未知领域"
+          },
+          {
+            "category": "社交",
+            "tag": "SOCIAL",
+            "path": "/Users/yaoyunqi/Desktop/个人生活照/IMG_9918.JPG",
+            "description": "持续社交与团队活动"
+          },
+          {
+            "category": "摄影",
+            "tag": "LIGHTROOM",
+            "path": "/Users/yaoyunqi/Desktop/个人生活照/Rec709_20260517_003.JPG",
+            "description": "Lightroom 后期处理作品"
+          }
+        ],
+        "all_photos_directory": "/Users/yaoyunqi/Desktop/个人生活照/",
+        "all_photos_list": [
+          "0a368e97a58aa2a0b3aa321700ccbaa8.JPG",
+          "89f69cd8597c932e0dc2d9bef99e23d8.JPG",
+          "9f9cca61828cd34343e5ddb252fc47a0.JPG",
+          "IDG_20251116_130546_454.JPG",
+          "IDG_20260125_180820_355.JPG",
+          "IMG_0018.JPG",
+          "IMG_4781.HEIC",
+          "IMG_6856.HEIC",
+          "IMG_9285.JPG",
+          "IMG_9556.JPG",
+          "IMG_9558.JPG",
+          "IMG_9918.JPG",
+          "Rec709_20260517_003.JPG"
+        ],
+        "figma_ai_zone": "此处可由 Figma AI 设计为交互式图片轮播、悬停放大效果或全屏画廊模式"
+      },
+      "figma_ai_notes": "图片网格可设计为 masonry 瀑布流布局；点击图片可进入全屏灯箱模式；悬停时显示类别标签动画；建议加入图片的 EXIF 信息展示"
+    },
+    {
+      "id": "page_07",
+      "title": "项目与愿景 · Projects & Vision",
+      "type": "expandable_modules_grid",
+      "layout": "3×2 模块卡片 + 点阵装饰",
+      "content": {
+        "section_title": "项目与愿景",
+        "section_label": "EXPANDABLE MODULES · 可扩展板块",
+        "description": "以下板块为 Figma AI 提供设计素材与可交互模块建议。每个区域均可由 AI 自由发挥，也可后续扩展为独立页面。",
+        "modules": [
+          {
+            "name": "个人 Blog",
+            "icon": "book-open",
+            "description": "分享数据分析见解、行业研究心得与留学经验。支持 Markdown 写作，可集成 GitHub Pages 或 Notion 发布。",
+            "figma_ai_level": "自由设计",
+            "accent_marker": true
+          },
+          {
+            "name": "数据作品集",
+            "icon": "bar-chart-3",
+            "description": "展示 Python 数据分析项目、Tableau 仪表板、机器学习模型。含交互式图表与案例研究。",
+            "figma_ai_level": "自由设计",
+            "accent_marker": false
+          },
+          {
+            "name": "全球足迹",
+            "icon": "globe",
+            "description": "互动地图展示求学与实习轨迹：江西 → 大连 → 上海 → 深圳 → 华盛顿 DC。可集成 Mapbox 实现。",
+            "figma_ai_level": "自由设计",
+            "accent_marker": false
+          },
+          {
+            "name": "联系与社交",
+            "icon": "message-circle",
+            "description": "集成 LinkedIn、GitHub、Email 等社交链接。可设计 Newsletter 订阅模块或联系表单。",
+            "figma_ai_level": "自由设计",
+            "accent_marker": false
+          },
+          {
+            "name": "成就墙",
+            "icon": "trophy",
+            "description": "IMA 案例大赛二等奖 · 校级三优一红 · 短跑队队长 · 校团委干事。可视化时间线展示成长里程碑。",
+            "figma_ai_level": "自由设计",
+            "accent_marker": false
+          },
+          {
+            "name": "AI 实验区",
+            "icon": "sparkles",
+            "description": "预留的创意自由区。可嵌入 AI Chatbot、动态数据可视化、生成式艺术作品或交互式简历。",
+            "figma_ai_level": "重点发挥",
+            "accent_marker": true
+          }
+        ]
+      },
+      "figma_ai_notes": "每个模块可展开为独立页面；卡片悬停时显示简介；AI 实验区是整个网站最自由的创意区域，建议 Figma AI 重点设计"
+    },
+    {
+      "id": "page_08",
+      "title": "收尾 · Closing",
+      "type": "split_closing",
+      "layout": "左 IKB 蓝半屏 + ASCII 呼吸场 + 右白底 Takeaway 三条",
+      "content": {
+        "left_half": {
+          "background": "IKB 克莱因蓝",
+          "section_label": "DESIGNED FOR FIGMA AI",
+          "statement": "Data drives\ndecisions.",
+          "statement_emphasis": "decisions",
+          "note": "Swiss International Style · IKB 克莱因蓝 · 白 / 黑 / 蓝",
+          "footer": "姚运祺 · 2026"
+        },
+        "right_half": {
+          "section_label": "TAKEAWAYS · 03 RULES",
+          "takeaways": [
+            {
+              "number": "01",
+              "title": "白 / 黑 / IKB 蓝 · 三色体系",
+              "description": "网站主色调：白色背景 + 黑色文字 + 克莱因蓝强调。拒绝渐变、阴影、圆角，保持瑞士风格直角纯色。",
+              "accent": false
+            },
+            {
+              "number": "02",
+              "title": "网格系统 + 非对称布局",
+              "description": "12 列模块化网格，左对齐，大幅留白。Inter / Helvetica 无衬线字体，极致字号对比（≥ 8:1）。",
+              "accent": false
+            },
+            {
+              "number": "03",
+              "title": "Figma AI 可自由发挥的交互模块",
+              "description": "所有标注「FIGMA AI」的虚线区域均可由 AI 重新设计。保留 Swiss 骨架，注入个性化视觉表达。",
+              "accent": true
+            }
+          ],
+          "closing_text": "完 · DESIGNED FOR FIGMA AI · SWISS INTERNATIONAL STYLE"
+        }
+      },
+      "figma_ai_notes": "收尾页与封面形成 IKB 色彩首尾闭环；左侧可保留 ASCII 呼吸场动效；右侧 takeaway 编号 03 用 IKB 蓝强调"
+    }
+  ],
+
+  "interactive_modules_for_figma_ai": {
+    "description": "以下是 PPT 中所有标注为 Figma AI 可自由设计的交互模块汇总",
+    "modules": [
+      {
+        "id": "figma_zone_01",
+        "location": "Page 2 - 关于我",
+        "type": "个人品牌视觉区",
+        "current_placeholder": "虚线边框 + 右上角 IKB 方块标记",
+        "suggestions": [
+          "设计个人标志/Logo",
+          "创建个性化背景图案或纹理",
+          "添加动态粒子或几何动画",
+          "自定义字体排版风格",
+          "设计交互式标签筛选器"
+        ]
+      },
+      {
+        "id": "figma_zone_02",
+        "location": "Page 3 - 教育轨迹",
+        "type": "交互式时间轴",
+        "suggestions": [
+          "滚动触发的渐进式时间轴动画",
+          "悬停展开学校详细信息",
+          "KPI 数字 count-up 动画",
+          "学校 logo/图标集成",
+          "添加地图标注教育地点"
+        ]
+      },
+      {
+        "id": "figma_zone_03",
+        "location": "Page 4 - 实习经历 (4张卡片底部)",
+        "type": "卡片交互增强",
+        "suggestions": [
+          "卡片翻转动画展示更多细节",
+          "关键数字的粒子或脉冲动画",
+          "点击展开完整项目描述",
+          "添加公司 logo 和品牌色点缀",
+          "时间线连接各段实习"
+        ]
+      },
+      {
+        "id": "figma_zone_04",
+        "location": "Page 5 - 技能矩阵",
+        "type": "交互式数据可视化",
+        "suggestions": [
+          "技能雷达图替代条形图",
+          "技术/软技能分类切换",
+          "条形图动画（从左至右生长）",
+          "技能等级筛选器",
+          "证书与获奖的轮播展示"
+        ]
+      },
+      {
+        "id": "figma_zone_05",
+        "location": "Page 6 - 生活维度",
+        "type": "图片画廊",
+        "suggestions": [
+          "Masonry 瀑布流布局",
+          "全屏灯箱图片查看器",
+          "悬停放大 + 类别标签动画",
+          "图片 EXIF 信息浮层",
+          "按类别筛选（摄影/登山/阅读/社交/探索）"
+        ]
+      },
+      {
+        "id": "figma_zone_06",
+        "location": "Page 7 - 项目与愿景 (6个模块)",
+        "type": "可扩展内容模块",
+        "suggestions": [
+          "每个模块展开为独立页面或弹窗",
+          "卡片悬停 3D 翻转效果",
+          "图标 Lottie 动画",
+          "模块拖拽排序",
+          "AI 实验区嵌入真正的 AI Chatbot"
+        ]
+      }
+    ]
+  },
+
+  "website_structure_suggestion": {
+    "description": "建议的完整个人网站页面结构",
+    "pages": [
+      { "route": "/", "title": "首页 · Home", "content": "封面 + 个人简介摘要" },
+      { "route": "/about", "title": "关于 · About", "content": "完整个人介绍 + 关键词标签云" },
+      { "route": "/education", "title": "教育 · Education", "content": "教育时间轴 + 学术数据" },
+      { "route": "/experience", "title": "经历 · Experience", "content": "实习经历详情 + 项目案例" },
+      { "route": "/skills", "title": "技能 · Skills", "content": "技能矩阵可视化 + 证书" },
+      { "route": "/gallery", "title": "生活 · Life", "content": "个人照片画廊 + 爱好展示" },
+      { "route": "/projects", "title": "项目 · Projects", "content": "数据作品集 + Blog" },
+      { "route": "/contact", "title": "联系 · Contact", "content": "联系方式 + 社交链接 + AI Chatbot" }
+    ]
+  },
+
+  "technical_suggestions": {
+    "frontend": {
+      "framework": "推荐 Next.js 或 Astro（静态站点生成）",
+      "styling": "Tailwind CSS + 自定义 Swiss 设计 token",
+      "animations": "Framer Motion / GSAP / Motion One",
+      "fonts": "Inter (Google Fonts) + Noto Sans SC + JetBrains Mono",
+      "icons": "Lucide Icons",
+      "deployment": "Vercel / Netlify / GitHub Pages"
+    },
+    "features": [
+      "响应式设计（桌面 + 平板 + 手机）",
+      "暗色模式切换",
+      "国际化 (中文 / 英文)",
+      "SEO 优化",
+      "WebGL 背景动画（低功耗模式可选）",
+      "图片懒加载 + WebP 格式优化",
+      "Contact Form 提交",
+      "Newsletter 订阅 (可选)"
+    ]
+  },
+
+  "design_do_and_dont": {
+    "do": [
+      "使用纯色块，拒绝渐变",
+      "保持直角，拒绝圆角",
+      "使用 1px hairline 分割线",
+      "左对齐 + 非对称留白",
+      "无衬线字体全家桶",
+      "IKB 蓝作为唯一强调色",
+      "大字号 weight 200 (ExtraLight)",
+      "图片容器保持直角无阴影",
+      "12 列网格系统对齐所有元素",
+      "数据与概念版式分开使用"
+    ],
+    "dont": [
+      "不要使用 box-shadow 阴影",
+      "不要使用 border-radius 圆角",
+      "不要使用 linear-gradient 渐变",
+      "不要混搭多种高亮色（只用 IKB 蓝）",
+      "不要使用衬线字体",
+      "不要在卡片上同时使用蓝色背景+蓝色描边",
+      "不要让大标题字重超过 300",
+      "不要让正文字号低于 16px",
+      "不要让装饰元素贴边或溢出页面",
+      "不要使用多于一种卡片填充类型并存"
+    ]
+  }
+}
